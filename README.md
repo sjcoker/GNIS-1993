@@ -1,5 +1,9 @@
 # USGS 1993 GeoData (GNIS): Genealogy & Citizen Science Edition (Version 2.0)
 
+**Simple Download Webpage**: **[https://sjcoker.github.io/GNIS-1993/](https://sjcoker.github.io/GNIS-1993/)** (clean, ad-free download page for genealogists; or use the direct download links just below).
+
+---
+
 **Original Dataset**: U.S. Geological Survey (USGS), September 1993 GNIS CD-ROM  
 **Extracted and Repackaged by**: Steven James Coker  
 **Non-Affiliation Notice**: Independent citizen-science preservation project; not affiliated with or endorsed by the U.S. Geological Survey (USGS) or the U.S. Board on Geographic Names (BGN).  
