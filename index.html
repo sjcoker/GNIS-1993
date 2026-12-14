@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>USGS 1993 GNIS Genealogy &amp; Citizen Science Edition</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1e293b; line-height: 1.6; }
+  header { background: #1e3a8a; color: #fff; padding: 28px 24px; }
+  header .inner { max-width: 980px; margin: 0 auto; }
+  header h1 { margin: 0 0 8px 0; font-size: 26px; }
+  header p { margin: 0; color: #dbeafe; font-size: 14.5px; }
+  .wrap { max-width: 980px; margin: 24px auto 48px auto; padding: 0 20px; }
+  .box { background: #fff; border-radius: 8px; padding: 22px 26px; margin-bottom: 18px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+  .box.featured { border-top: 4px solid #2563eb; }
+  h2 { margin-top: 0; color: #1e3a8a; font-size: 19px; }
+  h3 { color: #334155; font-size: 15.5px; margin: 16px 0 6px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 14px; }
+  .dl-card { border: 1px solid #e2e8f0; border-radius: 7px; padding: 15px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; }
+  .dl-card h3 { margin-top: 0; color: #1e3a8a; }
+  .dl-card p { font-size: 13.5px; margin: 0 0 12px 0; color: #334155; }
+  .btn { display: inline-block; text-align: center; padding: 9px 14px; border-radius: 5px; text-decoration: none; font-weight: 600; font-size: 13.5px; }
+  .btn.primary { background: #1d4ed8; color: #fff; }
+  .btn.primary:hover { background: #1e40af; }
+  .btn.secondary { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+  .btn.secondary:hover { background: #dbeafe; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 14px 0 4px 0; }
+  .stat { background: #eff6ff; border-radius: 6px; padding: 12px; text-align: center; }
+  .stat b { display: block; font-size: 20px; color: #1e3a8a; }
+  .stat span { font-size: 12.5px; color: #334155; }
+  ul { padding-left: 20px; margin: 6px 0 0 0; }
+  li { margin-bottom: 6px; font-size: 14px; }
+  code { background: #f1f5f9; padding: 1px 5px; border-radius: 3px; font-family: Consolas, Menlo, monospace; font-size: 13px; }
+  footer { text-align: center; font-size: 12.5px; color: #64748b; margin-top: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <h1>USGS 1993 GeoData (GNIS): Genealogy &amp; Citizen Science Edition</h1>
+    <p>Original Dataset: U.S. Geological Survey (USGS), September 1993 GNIS CD-ROM &bull; Extracted and Repackaged by: Steven James Coker &bull; Version 2.0</p>
+    <p style="margin-top:6px;font-size:13px;color:#bfdbfe;">Independent citizen-science preservation project; not affiliated with or endorsed by the U.S. Geological Survey (USGS) or the U.S. Board on Geographic Names (BGN).</p>
+  </div>
+</header>
+<div class="wrap">
+  <div class="box featured">
+    <h2>Free Downloads (100% Offline, Mac &amp; Windows Friendly)</h2>
+    <p>Preserves all <b>1,494,754</b> September 1993 USGS records, including <b>606,692 historic and cultural features</b> (family cemeteries, rural churches, schools, vanished post offices, mines, and locales) purged or removed from modern USGS GNIS releases.</p>
+    <div class="stats">
+      <div class="stat"><b>1,415,265</b><span>1993 Geographic Features</span></div>
+      <div class="stat"><b>606,692</b><span>Purged / Removed Since 1993</span></div>
+      <div class="stat"><b>76,920</b><span>1993 Topo Quadrangle Maps</span></div>
+      <div class="stat"><b>2,569</b><span>Bibliographic Citations</span></div>
+    </div>
+    <div class="grid">
+      <div class="dl-card">
+        <div>
+          <h3>Full Collection Plus (Recommended)</h3>
+          <p>Complete package for Mac, Windows, and Linux: Browser Guide, all 61 Google Earth KMZ layers, all 61 uncompressed State CSV spreadsheets, 1993 USGS manuals, Desktop Explorer (with fast FTS5 full-text search), and GIS GeoJSON.</p>
+        </div>
+        <a class="btn primary" href="https://github.com/sjcoker/GNIS-1993/releases/download/v2.0/USGS_1993_GNIS_Full_Collection_Plus_v2.0.zip">Download Full Collection Plus (384.9 MB)</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h3>700 MB CD-R Edition</h3>
+          <p>All 1,494,754 records engineered to fit onto a single standard 700 MB CD-R disc (665.9 MB unpacked; uses zipped state CSVs and compact SQLite database).</p>
+        </div>
+        <a class="btn secondary" href="https://github.com/sjcoker/GNIS-1993/releases/download/v2.0/USGS_1993_GNIS_CD-R_700MB_Edition_v2.0.zip">Download CD-R Edition (341.2 MB)</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h3>Google Earth Maps Only (61 States)</h3>
+          <p>All 61 hierarchical <code>.kmz</code> state files (1,390,910 WGS84 pins organized by 12 genealogy categories and county). Folders start unchecked so Google Earth loads fast.</p>
+        </div>
+        <a class="btn secondary" href="https://github.com/sjcoker/GNIS-1993/releases/download/v2.0/USGS_1993_GNIS_Google_Earth_KMZ_All_States_v2.0.zip">Download All 61 KMZ Maps (102.9 MB)</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h3>Spreadsheets Only (61 States + TOPO/BIBL)</h3>
+          <p>Unzips directly to ready-to-open UTF-8 <code>.csv</code> spreadsheets for Microsoft Excel, Apple Numbers, or LibreOffice Calc.</p>
+        </div>
+        <a class="btn secondary" href="https://github.com/sjcoker/GNIS-1993/releases/download/v2.0/USGS_1993_GNIS_Excel_CSV_All_States_v2.0.zip">Download All State CSVs (88.0 MB)</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h3>GIS Topographic Quadrangles (GeoJSON)</h3>
+          <p>76,884 geocoded 1993 USGS topographic quadrangle reference corners in standard RFC 7946 WGS84 GeoJSON for QGIS and ArcGIS Pro.</p>
+        </div>
+        <a class="btn secondary" href="https://github.com/sjcoker/GNIS-1993/releases/download/v2.0/USGS_1993_GNIS_GIS_TOPO_GeoJSON_v2.0.zip">Download GIS GeoJSON (1.9 MB)</a>
+      </div>
+      <div class="dl-card">
+        <div>
+          <h3>SHA-256 Verification Checksums</h3>
+          <p>Cryptographic SHA-256 fingerprints for all five downloadable ZIP bundles above.</p>
+        </div>
+        <a class="btn secondary" href="https://github.com/sjcoker/GNIS-1993/releases/download/v2.0/SHA256_CHECKSUMS_Release_v2.0.txt">View Release Checksums (.txt)</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>Mac and Windows Compatibility</h2>
+    <ul>
+      <li><b>Works Identically on Mac, Windows, and Linux (No Setup Required):</b> <code>Start_Here_Browser_Guide.html</code>, <code>Full_User_Guide.html</code>, all 61 Google Earth <code>.kmz</code> files, all 61 State <code>.csv</code> spreadsheets, all 8 cleaned 1993 USGS manuals in <code>Docs_1993/</code>, the SQLite database, and GeoJSON files.</li>
+      <li><b>Windows-Only Convenience Tools:</b> The compiled <code>App/GNIS_1993_Explorer.exe</code> and the <code>.bat</code> helper scripts are Windows-only. Mac and Linux users can drag folders directly in Finder and run the exact same Desktop Explorer via <code>python3 App/gnis_1993_explorer.py</code> (using Python 3 from <code>python.org</code>; no <code>pip</code> packages needed).</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Archival Provenance, Coordinate Resolution, and Disclosure</h2>
+    <ul>
+      <li><b>Strict Part 1 vs. Part 2 Separation:</b> Verbatim September 1993 USGS columns (<code>ID</code> through <code>ED</code>) are kept strictly separate from enhanced <code>ENH_</code> and cross-referenced <code>XREF_</code> fields.</li>
+      <li><b>1-Arc-Second Resolution Notice:</b> Original 1993 coordinates were digitized to the nearest 1 arc-second (approximately +/- 100 ft / +/- 30 m) from 1:24,000 paper topographic maps.</li>
+      <li><b>Software Development Disclosure:</b> Extraction, datum-transformation, packaging, QC audit, and Desktop Explorer scripts were developed by Steven James Coker with coding assistance from Google Gemini (via Antigravity). No AI system generated, edited, or inferred any geographic names, coordinates, or historical text.</li>
+    </ul>
+  </div>
+
+  <footer>Original Dataset: U.S. Geological Survey (Public Domain, 17 U.S.C. 105) &bull; Repackaged Edition &amp; Guides: Steven James Coker (MIT License) &bull; Independent preservation project; not affiliated with or endorsed by the USGS or U.S. Board on Geographic Names.</footer>
+</div>
+</body>
+</html>
