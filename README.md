@@ -1,6 +1,6 @@
 # USGS 1993 GeoData (GNIS): Genealogy & Citizen Science Edition (Version 2.0)
 
-**Simple Download Webpage**: **[https://sjcoker.github.io/GNIS-1993/](https://sjcoker.github.io/GNIS-1993/)** (clean, ad-free download page for genealogists; or use the direct download links just below).
+**Simple Download Webpage**: **[https://sjcoker.github.io/GNIS-1993/](https://sjcoker.github.io/GNIS-1993/)** (clean, ad-free download page for genealogists; OR use the direct download links just below).
 
 ---
 
